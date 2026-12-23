@@ -8,13 +8,6 @@ variables:
   GITHUB_USER: lotusnoir
   ANSIBLE_REMOTE_TMP: /tmp
   PY_COLORS: 1
-  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
-
-cache:
-  key: "${CI_PROJECT_NAME}-deps"
-  paths:
-    - .cache/pip
-    - .ansible/
 
 ######################################################
 # GENERATE CHANGELOG FILE
