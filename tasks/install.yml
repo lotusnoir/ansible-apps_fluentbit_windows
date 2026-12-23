@@ -20,7 +20,7 @@
   check_mode: false
   when: __fluentbit_win_stat.stat.exists
 
-# The first line of the output is "Fluent Bit v2.1.10"
+# The first line of the output is "Fluent Bit v5.2.2"
 - name: "Download and install"
   when: (__fluentbit_win_current.stdout_lines | default([''], true) | first | trim) != 'Fluent Bit v' ~ fluentbit_win_version
   block:

@@ -42,7 +42,7 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 
 | Variable | Default | Description |
 |----------|---------|--------------|
-| `fluentbit_win_version` | `2.1.10` | Release to install. |
+| `fluentbit_win_version` | `5.2.2` | Release to install. |
 | `fluentbit_win_url` | `packages.fluentbit.io` URL (win64) | URL of the installer (NSIS `.exe`). |
 | `fluentbit_win_checksum_url` | `<fluentbit_win_url>.sha256` | SHA256 file used to check the installer. Set it to an empty string for a mirror which does not provide this file. |
 
