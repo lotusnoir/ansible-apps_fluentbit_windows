@@ -156,3 +156,11 @@
     Time_Key  time
     Time_Format %d/%b/%Y:%H:%M:%S %z
     Types request_time:integer
+
+{% for parser in fluentbit_parsers | default([], true) %}
+
+[PARSER]
+{% for key, value in parser.items() %}
+    {{ key | capitalize }} {{ value }}
+{% endfor %}
+{% endfor %}
